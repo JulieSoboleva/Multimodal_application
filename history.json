@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2025-12-10T20:18:43.154544Z",
+    "interaction_type": "parse_demo",
+    "payload_preview": "https://www.apple.com/store?afid=p240%7Cbi~cmp-698199623~adg-1245748011916419~ad-77859387329000_kwd-77859623522050%3Aloc-190~dev-c~ext-~prd-~nt-search~crid-&cid=aos-us-kwbi-brand-update-110325-",
+    "result_summary": "Apple Store Mac iPad iPhone Watch Vision AirPods TV & Home Entertainment Accessories Support 0 + Order by 12/22 for free delivery of in-stock items by 12/24 | Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-10T20:17:43.250700Z",
+    "interaction_type": "image",
+    "payload_preview": "Site_3.png",
+    "result_summary": "Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-10T20:16:31.989358Z",
+    "interaction_type": "text",
+    "payload_preview": "Мочалка скраб для тела от Justice - это эффективное средство, которое поможет вам избавиться от ороговевшей кожи и добиться идеальной чистоты своего тела всего за несколько минут! Вихотка выполнена из жесткого и безопасного материала полипропилен. Он долговечный и прочный, хорошо выдерживает ежеднев",
+    "result_summary": "Мочалка скраб для тела от Justice - это эффективное средство, которое поможет вам избавиться от ороговевшей кожи и добиться идеальной чистоты своего тела всего за несколько минут"
+  },
+  {
+    "timestamp": "2025-12-10T18:44:17.565469Z",
+    "interaction_type": "parse_demo",
+    "payload_preview": "https://www.amazon.com/s/?ie=UTF8&keywords=prime+memberships&index=aps&tag=mh0b-20&ref=pd_sl_14hvkpvmoy_e&adgrpid=1337008649095062&hvadid=83563315841776&hvnetw=o&hvqmt=e&hvbmt=be&hvdev=c&hvlocint=&hvlocphy=59981&hvtargid=kwd-83564190876674:loc-190&hydadcr=27622_14802600&mcid=aa7899d1c70b3777bd62d033",
+    "result_summary": "Skip to Main content Results Filters Keyboard shortcuts Search alt + / Cart shift + alt + C Home shift + alt + H Orders shift + alt + O Show/Hide shortcuts shift + alt + Z To move between items, use your keyboard's up or down arrows | Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-10T18:42:14.753960Z",
+    "interaction_type": "parse_demo",
+    "payload_preview": "https://alfa-teks.ru/novaya-stranitsa.php?etext=2202.TzyA9i-qaqCLx8eeMOVRrWFqamZqeWJ3bnR1ZXZ0cmk.bd27fc8e15dadc5d42cf8f9c0372156e03c8e577&yclid=7259431123989037055&ybaip=1",
+    "result_summary": "Не удается получить доступ к сайту Превышено время ожидания ответа от сайта alfa-teks | Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-10T18:40:07.875350Z",
+    "interaction_type": "image",
+    "payload_preview": "Site_7.png",
+    "result_summary": "Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-10T18:39:40.810634Z",
+    "interaction_type": "text",
+    "payload_preview": "Специально разработанные для вальгуса и плоскостопия и пяточных шпорах, натоптышей, мозолей они помогут корректировать и облегчать дискомфорт, возвращая вашим ногам здоровое положение. Спортивные стельки с эффектом памяти адаптируются к контуру ваших стоп, обеспечивая индивидуальную поддержку. Наши ",
+    "result_summary": "Специально разработанные для вальгуса и плоскостопия и пяточных шпорах, натоптышей, мозолей они помогут корректировать и облегчать дискомфорт, возвращая вашим ногам здоровое положение"
+  },
+  {
+    "timestamp": "2025-12-10T18:30:11.464175Z",
+    "interaction_type": "image",
+    "payload_preview": "Site_5.png",
+    "result_summary": "Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-10T18:29:46.375655Z",
+    "interaction_type": "image",
+    "payload_preview": "Site_1.png",
+    "result_summary": "Сдержанное изображение конкурента (описание по умолчанию)."
+  },
+  {
+    "timestamp": "2025-12-09T06:20:18.137702Z",
+    "interaction_type": "parse_demo",
+    "payload_preview": "https://100ing.ru/",
+    "result_summary": "Интернет-магазин О компании Новости Бонусная программа Избранное ВОЙТИ | Зарегистрироваться Доставка Оплата и возврат Контакты Блог сформировать КП товаров 0 на сумму 0 р | Сдержанное изображение конкурента (описание по умолчанию)."
+  }
+]

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мониторинг конкурентов — MVP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel input-panel">
+        <h1>Ассистент «Мониторинг конкурентов»</h1>
+        <p class="subtitle">Поддержка текста, изображений и демо-парсинг.</p>
+
+        <form id="text-form">
+          <label for="text-input">Текст конкурента</label>
+          <textarea id="text-input" placeholder="Вставьте рекламу или описание конкурента"></textarea>
+          <button type="submit">Проанализировать текст</button>
+        </form>
+
+        <form id="image-form" enctype="multipart/form-data">
+          <label for="image-input">Загрузите изображение (баннер, упаковка)</label>
+          <input type="file" id="image-input" accept="image/*" />
+          <button type="submit">Проанализировать изображение</button>
+        </form>
+
+        <form id="parse-form">
+          <label for="url-input">Демо-парсинг страницы</label>
+          <input id="url-input" type="url" placeholder="https://example.com" />
+          <button type="submit">Собрать контент и проанализировать</button>
+        </form>
+
+        <button id="history-btn" class="secondary">Показать историю</button>
+      </section>
+
+      <section class="panel results-panel">
+        <div class="results-header">
+          <h2>Результаты</h2>
+          <span id="status-badge">готов</span>
+        </div>
+        <div id="results-output" class="results-output"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
